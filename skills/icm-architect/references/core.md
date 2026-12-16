@@ -11,7 +11,7 @@ Contents: Five-layer hierarchy · Contract format · Naming · Library rules · 
 | L0 | `AGENTS.md` | Where am I? | routing | 300–800 tokens |
 | L1 | root `CONTEXT.md` | Where do I go? | routing | 200–500 tokens |
 | L2 | stage `CONTEXT.md` | What do I do? | **the control point** | 200–500 tokens |
-| L3 | `references/`, `_shared/` | What rules apply? | factory (stable) | 500–2k tokens |
+| L3 | `skill://icm-architect/references/`, `_shared/` | What rules apply? | factory (stable) | 500–2k tokens |
 | L4 | `output/`, run artifacts | What am I working with? | product (per-run) | varies |
 
 - L0–L2 are the catalog: small, stable, no content payload.
@@ -21,7 +21,7 @@ Contents: Five-layer hierarchy · Contract format · Naming · Library rules · 
 
 ## Contract format
 
-Every working folder carries a `CONTEXT.md` shaped like this (copy from `assets/templates/stage-CONTEXT.md`):
+Every working folder carries a `CONTEXT.md` shaped like this (copy from `skill://icm-architect/assets/templates/stage-CONTEXT.md`):
 
 ```markdown
 # 02_script - turn research into a script
@@ -31,7 +31,7 @@ One job: write the script from the research output.
 ## Inputs
 - Working (this run): `../01_research/output/research.md`
 - Reference (every run): `../../_shared/voice.md`
-- Reference (every run): `references/structure.md`
+- Reference (every run): `skill://icm-architect/references/structure.md`
 
 Do NOT load: other stages' references, earlier runs, the whole `_shared/` folder.
 
